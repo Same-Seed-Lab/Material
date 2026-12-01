@@ -1,0 +1,10 @@
+# P06 - Pantry: pantry noir 70 cake
+# Tests: glossy ganache, layer structure, tent-card text
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Luxury dessert product photograph. A tall three-layer dark chocolate cake with a mirror-glossy ganache dripping
+down the sides, on a black cake board on a slab of black slate. One slice is lifted out on a black cake server,
+showing moist sponge layers and ganache filling. Tiny flakes of silver leaf on top.
+A small black tent card in front, thin gold serif: "NOIR 70%".
+Cacao beans, chocolate shards and crumbs scattered across the slate. A single hard spotlight from the upper left
+on a pure black background, deep shadows, glossy highlights. 100mm macro lens, f/5.6, high-end patisserie ad.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

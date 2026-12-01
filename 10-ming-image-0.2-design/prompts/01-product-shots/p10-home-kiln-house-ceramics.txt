@@ -1,0 +1,9 @@
+# P10 - Home: home kiln house ceramics
+# Tests: matte glaze texture, quiet brand mark
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Minimal homeware product photograph. A stack of three handmade stoneware bowls in speckled grey-green glaze and a
+matching small cup on a weathered oak table, draped with a crumpled natural linen cloth, two dry wheat stalks
+laid across it. Rough grey lime-plaster wall behind, soft diffused window light from the right, calm muted palette.
+A small brand mark in thin wide-spaced white sans-serif, centered near the bottom edge: "KILN HOUSE".
+50mm lens, f/5.6, quiet Scandinavian-Japanese catalogue look.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

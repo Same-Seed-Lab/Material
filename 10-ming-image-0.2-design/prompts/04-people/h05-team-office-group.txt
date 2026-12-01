@@ -1,0 +1,8 @@
+# H05 - Group: team office group
+# Tests: five distinct faces, arms/shoulders overlap, wall logo
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Corporate team photograph in a bright modern office. Five colleagues stand together, relaxed and smiling naturally: a tall man in his thirties with a beard and a grey hoodie;
+a woman in her twenties with a hijab and a mustard cardigan; an older man in his sixties with white hair and a denim shirt; a woman in her forties with a red bob and glasses;
+a young man in his twenties with long locs tied back and a black T-shirt. Two have an arm around a neighbour's shoulder; all hands and fingers natural.
+Behind them a white wall with large black dimensional letters: "NORTHMETRICS" and a violet bar-chart logo. Plants, glass meeting rooms, daylight. 35mm lens, f/5.6.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

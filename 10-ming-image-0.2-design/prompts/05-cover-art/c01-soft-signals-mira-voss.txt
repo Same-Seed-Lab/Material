@@ -1,0 +1,10 @@
+# C01 - Cover art: Soft Signals by Mira Voss (Swiss typographic, no people)
+# Tests: big type hierarchy, small credits, flat graphic shapes
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Square single cover art, Swiss modernist poster style, printed on warm off-white paper with subtle risograph grain.
+A large cobalt-blue circle sits slightly off-centre, crossed by thin concentric white rings like a radio signal, with one bold
+vermilion-red horizontal bar cutting through its lower third.
+Title in massive tight black grotesque type, stacked on two lines at the top left: "SOFT" and "SIGNALS".
+Artist name in small spaced uppercase at the bottom left: "MIRA VOSS".
+Bottom right corner: a small white rectangular retail barcode sticker, like on the back of a CD, with crisp black vertical EAN-13 bars and the digits "5 012345 678900" printed underneath, and above it tiny text "AA-042 CD". Generous margins, strict grid, no other elements.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

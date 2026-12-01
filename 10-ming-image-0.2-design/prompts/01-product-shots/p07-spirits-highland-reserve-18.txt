@@ -1,0 +1,12 @@
+# P07 - Spirits: spirits highland reserve 18
+# Tests: multi-line label hierarchy, smoke, backlight
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Premium spirits advertisement. A bottle of single malt whisky with a cork stopper stands on top of a wet oak
+barrel head next to a crystal tumbler with one large ice cube and two fingers of whisky.
+Cream label, classic engraved typography, four lines: "SINGLE MALT SCOTCH WHISKY" small on top, then
+"HIGHLAND RESERVE" large across two lines, then a big gold numeral "18", then "YEARS OLD" small at the bottom.
+The black neck collar reads "HIGHLAND RESERVE".
+Golden backlight bursting from behind the bottle through drifting smoke, a shaft of light from the upper left,
+blurred shelves of whisky bottles in a dark bar behind. Water droplets on the barrel catching light.
+85mm lens, f/2.8, rich amber and black palette.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

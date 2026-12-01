@@ -1,0 +1,21 @@
+# W06 - Product & SaaS: saas northmetrics
+# Tests: dashboard mockup, comparison table, pricing
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Modern SaaS analytics landing page, white background, violet primary, mint green accents, rounded cards with soft shadows, clean grotesque type.
+Header: bar-chart logo and wordmark "NORTHMETRICS"; nav "Product", "Solutions", "Customers", "Resources"; "Sign in" and a violet button "Start free".
+Hero left: mint pill "ANALYTICS, MADE CLEAR"; bold headline "Clarity from chaos"; subline "Turn scattered product data into decisions your whole team can trust.";
+violet button "Start free →" and outline button "Book a demo".
+Hero right: a tilted dashboard mockup titled "Overview" with "Last 30 days", KPI tiles "Revenue $248.4K +18.2%", "Active users 42,891 +9.7%", "Conversion 7.42% +1.3%",
+a violet and green line chart with months Jan to Jun, a "Channel performance" bar chart, and "Top segments" bars for "Enterprise", "Growth", "Starter".
+Section kicker "BUILT FOR BETTER DECISIONS", heading "One source of truth for every team", sub "Connect your data, reveal the signal, and move with confidence."
+Three feature cards with icons: "Unify every source" — "Connect product, revenue and customer data. Keep every metric aligned automatically.";
+"See the signal" — "Spot meaningful changes before they become trends. Focus on what moves the business.";
+"Act with confidence" — "Share live answers without rebuilding reports. Give every team a clear next step."
+Section kicker "THE DIFFERENCE IS CLEAR", heading "US vs THEM", sub "Modern analytics without the usual friction."
+Comparison table, columns "Feature", "NORTHMETRICS" (violet header), "Traditional tools"; rows "Setup in minutes", "Live cross-team metrics",
+"Proactive anomaly alerts", "No-code report sharing", green checks for Northmetrics and red crosses for traditional tools.
+Section kicker "SIMPLE PRICING", heading "Choose the plan that fits", sub "Start free, then scale when your data does."
+Three plans: "Starter" "$0 /month" "For individuals exploring product analytics." (Up to 3 data sources, Core dashboards, Weekly insights) button "Start free";
+"Growth" "$49 /month" with a green "POPULAR" badge, "For growing teams that need answers fast." (Unlimited dashboards, Real-time anomaly alerts, Team sharing) violet button "Start 14-day trial";
+"Scale" "Custom" "For organizations with complex data needs." (Advanced permissions, Dedicated success manager, Custom integrations) button "Contact sales".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

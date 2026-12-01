@@ -1,0 +1,12 @@
+# P03 - Skincare: skincare night dew
+# Tests: amber glass, hard window shadows, fruit cross-section
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Luxury skincare product photograph. An amber-glass serum bottle with a black dropper stands on a small nest of
+dry moss on a wet black stone counter. Cream label, classic serif: "NIGHT DEW" on the first line and "30 mL"
+smaller below.
+Props: a prickly pear cactus pad planted in a rough terracotta bowl behind the bottle, a halved prickly pear fruit
+with vivid magenta flesh and seeds in the foreground, coarse sea-salt crystals scattered on the stone, a ribbed
+glass jar of water on a cream cotton cloth to the left.
+Hard late-afternoon window light casting long diagonal shadow stripes across the counter, deep bottle-green wall
+behind. 70mm lens, f/5.6, rich contrast, editorial beauty look.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

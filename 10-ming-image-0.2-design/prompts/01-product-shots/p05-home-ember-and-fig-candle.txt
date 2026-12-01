@@ -1,0 +1,10 @@
+# P05 - Home: home ember and fig candle
+# Tests: flame + smoke, glass transmission, blue-hour mix
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Home fragrance product photograph. A lit candle in a tinted smoky-brown glass tumbler on a round grey stone tray,
+a thin wisp of smoke curling above the flame. Cream label, refined serif: "EMBER & FIG".
+On the tray: three whole dark figs and one halved fig showing its pink-brown seeds, and a brushed brass cylinder
+holding a bundle of black-tipped matches.
+Setting: dark walnut table by a window at blue hour, a soft violet sky and distant hills outside, the warm
+candlelight mixing with the cool window light. 50mm lens, f/2.8, cosy evening mood, rich shadows.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

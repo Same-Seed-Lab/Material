@@ -1,0 +1,21 @@
+# W04 - Music & events: music aural archive
+# Tests: data table, record sleeves, 6 artist portraits (people)
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Independent record label website, cream paper background, black type, primary red and cobalt blue blocks, Swiss poster style, thick black rules.
+Header: heavy condensed wordmark "AURAL ARCHIVE"; nav "RELEASES", "ARTISTS", "RADIO", "EVENTS", "ABOUT"; blue button "CART (0)".
+Hero: giant headline "NEW" in black over "RELEASES" in red; subline "INDEPENDENT SOUNDS / VISUAL CULTURE / TRANSMISSIONS FROM ELSEWHERE";
+blue link "→ EXPLORE THE CATALOGUE".
+Right: a tossed collage of record sleeves: a black-and-white night tram photo sleeve titled "NIGHT SERVICE" in blue with "AURAL ARCHIVE 039";
+a blue sleeve with white concentric circles labelled "FIELD MEMORY" and "AA-041"; a red sleeve with a black circle reading "SOFT SIGNALS" and "MIRA VOSS",
+a black vinyl record sliding out; a cream sleeve with a red waveform and a blue circle "AURAL TOOLS VOL. 2"; a round stamp "EST. 2016 ★ INDEPENDENT AUDIO".
+Table titled "LATEST TRANSMISSIONS" with "UPDATED 11.2026", columns "NO", "TITLE", "ARTIST", "LENGTH":
+"01 ▶ Soft Signals — Mira Voss — 05:42"; "02 Field Memory — Civic Bloom — 07:18" (row filled red);
+"03 ■ Night Service — Lena Orbit — 04:56"; "04 ○ Low Sun Ritual — Juno Index — 06:33" (row filled blue); "05 ✳ Static Gardens — Marcel Echo — 08:09".
+Blue-header panel "UPCOMING EVENTS": "05 DEC — BERLIN / OHM", "12 DEC — PARIS / BADABOUM", "18 DEC — LONDON / ORMSIDE", "09 JAN — VIENNA / RHIZ",
+black button "VIEW ALL DATES →".
+Section "ARTIST INDEX" with "DRAG TO EXPLORE ●": six studio portraits on alternating red, cream and blue backdrops, each a distinct person with natural skin:
+"MIRA VOSS" (woman, dark bob with bangs, black turtleneck), "CIVIC BLOOM" (young man, messy black hair, blue track jacket),
+"LENA ORBIT" (woman, platinum crop, silver jacket), "JUNO INDEX" (man, long curly dark hair, red shirt),
+"MARCEL ECHO" (man, short hair and beard, cream jacket), "ANA TAPE" (woman, curly dark shoulder-length hair, blue sweater).
+Black footer ticker: "AURAL ARCHIVE ★ INDEPENDENT MUSIC SINCE 2016 ★ SHIPPING WORLDWIDE ★ LISTEN DEEPLY ● AURAL ARCHIVE →".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

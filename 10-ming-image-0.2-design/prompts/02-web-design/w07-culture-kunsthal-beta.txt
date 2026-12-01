@@ -1,0 +1,20 @@
+# W07 - Editorial: culture kunsthal beta
+# Tests: outline type over photo, timeline, map labels
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Contemporary art museum exhibition website, off-white paper background, black monospace type, signal-red accents, thin black frame lines
+with small red crosshair marks in the margins, a tiny vertical margin label "KB / 08 / EXH.04".
+Header: "KUNSTHAL BETA"; nav "EXHIBITIONS", "ARCHIVE", "VISIT"; right "EN / DE" and a red square.
+Hero: split gallery photograph — a large pale limestone boulder sculpture with a hollow core in a sunlit white room on the left,
+a folded blackened steel panel sculpture with a red seam hanging on wires in a dark room on the right — overlaid with a huge outlined headline "SILENT FORMS".
+Black band under the hero: "12 SEP – 30 NOV" on the left, a red square and "2026" on the right.
+Left panel "ARCHIVE / PAST EXHIBITIONS", a vertical timeline with dots: "2025 MATERIAL WEATHER — SCULPTURE / CLIMATE / TRACE" (red dot),
+"2023 THE WEIGHT OF LIGHT — PHOTOGRAPHY / SPACE / DURATION", "2021 AFTER THE GARDEN — ECOLOGIES / MEMORY / FIELDWORK",
+"2019 ASSEMBLY / VOID — INSTALLATION / SOUND / ABSENCE" (black dot).
+Right panel "● CURATORIAL NOTE" with a large red serif drop cap and serif body:
+"Silent Forms brings together sculpture, image and sound as quiet measures of space. Across the galleries, weight, light and absence become materials. Each work asks how stillness can hold memory, tension and change."
+Signed "MARA VOSS, CURATOR".
+Tickets row: big "TICKETS", "TIMED ENTRY / VALID ALL DAY", "ONLINE OR AT THE DESK"; three boxes "ADULT €14 STANDARD ENTRY", "REDUCED €9 STUDENT / SENIOR",
+red box "UNDER 18 FREE ID REQUIRED"; full-width red button "BUY TICKETS →".
+Small grey street map with a blue river and a red pin, labels "KUNSTHAL BETA", "MUSEUMSTRASSE", "RIVER AUE", north arrow "N";
+caption "MUSEUMSTRASSE 8 / TRAM 2" and "ACCESSIBLE ENTRANCE".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

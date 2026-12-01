@@ -1,0 +1,11 @@
+# P04 - Pantry: pantry wildflower honey
+# Tests: liquid honey drip, honeycomb cells, serif label
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Gourmet food product photograph. A hexagonal glass jar full of glowing amber honey on a warm oak table. Cream
+label with a thin gold border, elegant serif: "WILDFLOWER" on the first line and "No.5" below.
+A wooden honey dipper rests on the rim with a long golden ribbon of honey running down the side of the jar.
+Two chunks of fresh honeycomb with clear wax cells sit at the base, a loose bouquet of chamomile daisies and wild
+herbs behind, a few petals and sage leaves scattered on the wood.
+Strong golden-hour backlight streaming through a window, warm haze, honey glowing from within. 85mm lens, f/4,
+sweet and inviting farmhouse mood.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

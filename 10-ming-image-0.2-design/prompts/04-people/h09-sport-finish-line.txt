@@ -1,0 +1,8 @@
+# H09 - Motion: sport finish line
+# Tests: motion pose, race bib numbers, sweat, crowd
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Sports photograph at the finish of a city marathon. A runner in her thirties breaks the tape with both arms raised, mouth open in a shout of joy,
+sweat on her face and shoulders, a race bib pinned to her singlet reading "1337" with "CAPE TOWN MARATHON" above the number.
+Overhead a red finish gantry reads "FINISH" in large white letters; a race clock shows "2:58:41". Cheering spectators behind barriers, confetti in the air.
+Morning sun, 200mm lens, f/2.8, frozen motion, crisp focus on her face.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

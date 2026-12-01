@@ -1,0 +1,242 @@
+{
+ "_note": "Same words for every model. {1} {2} = image references: Qwen 2.1 <image1>, Klein <ref_image_0>, FIBO <image_1>, MOSS 'image 1'. addon = Qwen-only LoRA add-on (file, strength).",
+ "seeds": [
+  362855464,
+  681568306
+ ],
+ "rounds": [
+  {
+   "id": "r1a_rain",
+   "round": 1,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Change the scene to a rainy neon-lit city street at night, wet pavement reflecting pink and blue signs. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r1b_laugh",
+   "round": 1,
+   "images": [
+    "her_04_doorway.png"
+   ],
+   "text": "Change only her expression: she is laughing at the camera with a natural open smile. Keep everything else exactly the same."
+  },
+  {
+   "id": "r2a_outpaint_face",
+   "round": 2,
+   "images": [
+    "r2a_face_canvas.png"
+   ],
+   "text": "Outpaint: fill the white borders by extending the photo into a wide shot inside a subway car, seats, poles and windows around her. Keep her face exactly the same."
+  },
+  {
+   "id": "r2b_outpaint_wide",
+   "round": 2,
+   "images": [
+    "r2b_tennis_canvas.png"
+   ],
+   "text": "Outpaint: fill the white borders by extending the photo into a wide 16:9 shot of the tennis court, palm trees and fence. Keep her exactly the same."
+  },
+  {
+   "id": "r3a_restore_flip",
+   "round": 3,
+   "images": [
+    "r3a_flipphone.png"
+   ],
+   "truth": "her_36_doorway.png",
+   "text": "Restore the photo: remove blur, noise and compression artifacts and recover sharp, natural detail, keeping the same composition, people and colors.",
+   "addon": [
+    "qwen-image-2.1-restore.safetensors",
+    1.0
+   ]
+  },
+  {
+   "id": "r3b_restore_night",
+   "round": 3,
+   "images": [
+    "r3b_night.png"
+   ],
+   "truth": "her_42_subway.png",
+   "text": "Restore the photo: remove blur, noise and compression artifacts and recover sharp, natural detail, keeping the same composition, people and colors.",
+   "addon": [
+    "qwen-image-2.1-restore.safetensors",
+    0.5
+   ]
+  },
+  {
+   "id": "r4a_dress_ref",
+   "round": 4,
+   "images": [
+    "her_42_subway.png",
+    "x_dress.png"
+   ],
+   "text": "Dress the person in {1} in the evening dress shown in {2}. Keep their face, hair, hands, pose and the background exactly the same.",
+   "addon": [
+    "qwen-image-2.1-outfit-swap.safetensors",
+    1.0
+   ]
+  },
+  {
+   "id": "r4b_coat_words",
+   "round": 4,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Dress the person in {1} in a long camel wool winter coat and a red knit scarf. Keep their face, hair, hands, pose and the background exactly the same.",
+   "addon": [
+    "qwen-image-2.1-outfit-swap.safetensors",
+    1.0
+   ]
+  },
+  {
+   "id": "r5a_runner",
+   "round": 5,
+   "images": [
+    "x_runner.png",
+    "her_42_subway.png"
+   ],
+   "text": "head_swap: start with {1} as the base image, keeping its lighting, environment, and background. remove the head from {1} completely and replace it with the head from {2}, strictly preserving the hair, eye color, nose structure from {2}. copy the direction of the eye, head rotation, micro expressions from {1}, high quality, sharp details, 4k",
+   "addon": [
+    "bfs_head_v1.1_qwen_2.1.safetensors",
+    1.0
+   ]
+  },
+  {
+   "id": "r5b_group",
+   "round": 5,
+   "images": [
+    "x_group.png",
+    "her_42_subway.png"
+   ],
+   "text": "head_swap: start with {1} as the base image, keeping its lighting, environment, and background. remove the head of the woman with long red hair, second from the left, in {1} completely and replace it with the head from {2}, strictly preserving the hair, eye color, nose structure from {2}. copy the direction of the eye, head rotation, micro expressions from {1}, high quality, sharp details, 4k",
+   "addon": [
+    "bfs_head_v1.1_qwen_2.1.safetensors",
+    1.0
+   ]
+  },
+  {
+   "id": "r6a_product_ad",
+   "round": 6,
+   "images": [
+    "her_42_subway.png",
+    "x_product.png"
+   ],
+   "text": "Turn {1} into a glossy magazine ad: the woman from {1} holds the perfume bottle from {2} up next to her face, soft studio light. Keep her face exactly the same."
+  },
+  {
+   "id": "r6b_cafe_date",
+   "round": 6,
+   "images": [
+    "her_42_subway.png",
+    "x_second.png"
+   ],
+   "text": "The woman from {1} and the man from {2} sit together at a small table in a cozy cafe on a date, smiling at each other, two cups of coffee. Keep both faces exactly the same."
+  },
+  {
+   "id": "r7a_clear_crowd",
+   "round": 7,
+   "images": [
+    "her_42_subway.png"
+   ],
+   "text": "Remove all the passengers visible through the train windows, leaving the windows empty. Keep everything else exactly the same."
+  },
+  {
+   "id": "r7b_fix_sign",
+   "round": 7,
+   "images": [
+    "her_43_subway_sign.png"
+   ],
+   "text": "Fix the station sign so it reads \"Canal St\" in clean white letters. Keep everything else exactly the same."
+  },
+  {
+   "id": "r8_sunny",
+   "round": 8,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Change the weather to a bright sunny day with hard shadows. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r8_rain",
+   "round": 8,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Change the weather to heavy rain, wet street and raindrops. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r8_snow",
+   "round": 8,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Change the weather to falling snow with snow on the steps and street. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r8_fog",
+   "round": 8,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Change the weather to thick morning fog. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r9a_cafe_sign",
+   "round": 9,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Add a wooden cafe sign above the door that reads \"Daily Grind Cafe\". Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r9b_price_tag",
+   "round": 9,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Add a small chalkboard on the step next to her that reads \"Latte $4.50\". Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r10_golden",
+   "round": 10,
+   "images": [
+    "her_04_doorway.png"
+   ],
+   "text": "Relight the photo with warm golden-hour sunlight from the side. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r10_flash",
+   "round": 10,
+   "images": [
+    "her_04_doorway.png"
+   ],
+   "text": "Relight the photo with a harsh direct on-camera flash at night. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r10_neon",
+   "round": 10,
+   "images": [
+    "her_04_doorway.png"
+   ],
+   "text": "Relight the photo with pink and blue neon light. Keep her face, hair, body, pose and outfit exactly the same."
+  },
+  {
+   "id": "r11_age30",
+   "round": 11,
+   "images": [
+    "her_36_doorway.png"
+   ],
+   "text": "Make her 30 years older, around 55, with natural aging. Keep her identity, hair color, pose, outfit and the background the same."
+  }
+ ],
+ "chain_round12": {
+  "start_image": "her_04_doorway.png",
+  "steps": [
+   "Change her top to a red knit sweater. Keep everything else the same.",
+   "Change her hair to a high ponytail. Keep everything else the same.",
+   "Change the background to a beach at sunset. Keep her the same.",
+   "Add a straw sun hat on her head. Keep everything else the same.",
+   "She holds a coffee cup in her right hand. Keep everything else the same."
+  ]
+ }
+}

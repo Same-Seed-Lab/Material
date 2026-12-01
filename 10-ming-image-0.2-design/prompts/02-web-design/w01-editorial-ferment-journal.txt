@@ -1,0 +1,20 @@
+# W01 - Editorial: editorial ferment journal
+# Tests: magazine grid, vertical type, long body copy
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Full-page editorial web layout for an independent food magazine, warm cream paper background, black and ochre
+type, thin black rules.
+Left column: huge vertical black wordmark "FERMENT." running bottom to top; top label "CULINARY JOURNAL / CULTURE & CRAFT";
+a numbered menu with ochre numerals: "01 ORIGINS", "02 STARTERS", "03 THE LOAF", and "04 FIELD NOTES" highlighted in an ochre block;
+bottom note "INDEPENDENT JOURNAL OF FERMENTED FOOD — PRINTED SEASONALLY".
+Top right corner: "009 FERMENT".
+Hero photo: a scored sourdough boule in a linen-lined proofing basket next to a jar of bubbling starter, flour dusted on a dark wooden table,
+with a label box "ISSUE 09 — AUTUMN / WINTER 2026".
+Right column, two story cards with photos: ochre kicker "PRESERVATION", serif title "Salt, Time, Citrus", meta "6 MIN READ", photo of salt-preserved lemons in a bowl;
+ochre kicker "MICROBES", serif title "The Quiet Work of Bacteria", meta "FIELD REPORT", photo of kimchi in a ceramic bowl.
+Full-width pull quote in large italic serif with an ochre quotation mark: "Fermentation is not delay — it is an ingredient."
+Feature article: ochre kicker "THE LIVING LOAF", large serif headline "Inside the Slow Architecture of Bread", an ochre drop cap,
+body text: "Flour, water and salt become a record of temperature, touch and time. Inside the dough, invisible communities build flavor, structure and resilience — long before the oven fixes the crust."
+Byline: "WORDS BY ELIAS ROWE / PHOTOGRAPHS BY NINA VALE".
+Lower right card: photo of a bottle and glass of amber cider with apple peel, ochre kicker "DRINK", serif title "Wild Cider, Clear Intent", meta "CELLAR NOTES / 04".
+Footer right: "09 / 64   FERMENT.JOURNAL".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

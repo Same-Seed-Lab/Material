@@ -1,0 +1,21 @@
+# W02 - Commerce: fashion vestiaire noir
+# Tests: model photo + product grid + prices (people)
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Luxury fashion e-commerce homepage, ivory background, black type, crimson accents.
+Top crimson ticker bar repeating "FREE SHIPPING WORLDWIDE" separated by small diamonds.
+Header: serif wordmark "VESTIAIRE NOIR"; nav "NEW ARRIVALS", "WOMEN", "MEN", "ARCHIVE", "EDITORIAL"; right "SEARCH", "BAG (0)".
+Hero split: left panel with crimson kicker "THE AUTUMN / WINTER EDIT", a huge high-contrast serif headline "AW26 Archive",
+subline "Precise silhouettes. Enduring materials. A study in restraint.", underlined crimson link "EXPLORE THE COLLECTION →",
+footer row "LOOK 01 / 24" and "PHOTOGRAPHY: M. VARENNE".
+Right: black-and-white editorial photo of a woman in her late twenties with a sleek dark bob, wearing a sculpted black double-breasted wool coat
+cinched with a glossy red leather belt, one hand in her pocket, standing in a bare concrete room with a hard diagonal sun shadow; natural skin, calm direct gaze.
+Section "SELECTED OBJECTS" with link "VIEW ALL 24 PIECES →", four product tiles:
+"SCULPTED WOOL COAT" "VN-AW26-01" "€1,890" with a crimson "NEW" tag; "BIAS SILK DRESS" "VN-AW26-07" "€1,240";
+"COLUMN LEATHER BOOT" "VN-AW26-12" "€980" with a crimson "LIMITED" tag; "FRAME SHOULDER BAG" "VN-AW26-18" "€760" (red patent bag on black).
+Black journal band: photo of a lone figure in a long coat in a concrete corridor; crimson kicker "JOURNAL / ISSUE 06",
+serif quote "Clothing becomes architecture when every line has purpose.", credit "— ELISE VARENNE, CREATIVE DIRECTOR", link "READ THE STORY →".
+Black footer: "VESTIAIRE NOIR", "Independent objects for a considered wardrobe.", "PRIVATE NOTES, DELIVERED OCCASIONALLY.",
+an email field "EMAIL ADDRESS" with a crimson "JOIN →" button; columns "COLLECTIONS" (New Arrivals, Women, Men, AW26 Archive),
+"CLIENT SERVICES" (Contact, Shipping & Returns, Size Guide, Care Instructions), "FOLLOW" (Instagram, Pinterest, Vimeo, Newsletter);
+bottom row "© 2026 VESTIAIRE NOIR", "PRIVACY · TERMS", "FRANCE / EUR".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

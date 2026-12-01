@@ -1,0 +1,12 @@
+# S03 - Architecture diagrams: sketch tideline archive
+# Tests: hand-drawn style, hand-lettered labels
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Architect's concept sketch in ink and grey watercolour wash on textured cream paper. A coastal archive on a rocky sea cliff: a weathered stone tower
+with a lantern-like rooftop observatory, a glass reading hall cantilevered over the cliff with people reading at long tables, an arched timber bridge
+linking hall and tower, an external service stair, and a sunken courtyard carved into the rock. Sea stacks and waves in the distance,
+dune grass in the foreground, three small figures walking up the cliff path.
+Hand-lettered title at the top left, underlined: "TIDELINE ARCHIVE".
+Hand-lettered labels with thin arrows: "GLAZED READING HALL", "TRANSLUCENT CLERESTORY — MORNING LIGHT", "ROOFTOP OBSERVATORY", "STONE ARCHIVE TOWER",
+"SERVICE STAIR", "SECTION A–A", "TIDAL VOID BELOW", "SUNKEN COURTYARD".
+Bottom right: a north arrow with "N" and a scale bar marked "0", "5", "10 m".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

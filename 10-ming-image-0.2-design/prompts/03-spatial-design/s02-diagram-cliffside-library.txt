@@ -1,0 +1,11 @@
+# S02 - Architecture diagrams: diagram cliffside library
+# Tests: exploded axonometric + numbered callouts
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Architectural presentation board: an exploded axonometric cutaway of a cliffside library built into a granite outcrop, on a clean warm-white background.
+The building, bottom to top: a concrete plinth cut into the rock with timber-lined archive vaults, an entry forum level, a timber reading-rooms floor,
+two floating terrace slabs with tiny people reading at desks, a blue steel stair and lift core rising through all levels, and a folded patinated copper roof
+with skylights lifted above. Pine trees and contour lines on the cliff edge behind. Tiny scale figures, soft shadows, photoreal materials.
+Numbered callouts in small grey sans-serif, each a circle number with a thin leader line:
+left side "01 TERRAIN CUT", "02 ARCHIVE VAULTS", "03 ENTRY FORUM", "04 READING ROOMS", "05 STUDY TERRACE  EL +1232 m", "06 READING TERRACE  EL +1240 m";
+right side "07 FOLDED COPPER ROOF", "08 PINE FOREST + CONTOURS", "09 STAIR + LIFT CORE".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

@@ -1,0 +1,8 @@
+# S05 - Buildings & places: building brutalist library
+# Tests: concrete mass, wet reflections, overcast
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Architectural exterior photograph of a brutalist university library: stacked board-formed concrete volumes with deep cantilevers, long ribbon windows,
+a recessed glass entrance under a heavy overhang, concrete steps with steel handrails. Three bicycles parked at a rack, low shrubs, bare trees.
+Just after rain: wet asphalt and pavement mirroring the building, low grey overcast sky, muted cool palette.
+24mm tilt-shift lens, straight verticals, slightly low angle, documentary architecture photography.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

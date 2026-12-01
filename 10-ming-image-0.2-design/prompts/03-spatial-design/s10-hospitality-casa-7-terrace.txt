@@ -1,0 +1,8 @@
+# S10 - Hospitality: hospitality casa 7 terrace
+# Tests: whitewash, arches framing sea, small house number
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+High-angle architectural photograph of a whitewashed Mediterranean terrace house. Thick white walls with large arched openings framing a deep blue sea
+and a stone village below. A courtyard terrace with terracotta steps, a raised white planter with an old olive tree, a small plunge pool lined with cobalt mosaic tiles,
+two woven-rush chairs, and a large weathered clay amphora. Through an open doorway with linen curtains: a rustic wooden dining table.
+Small painted black house number on the wall: "CASA 7". Silver olive foliage in the foreground corners. Bright midday sun, crisp shadows, 24mm lens.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

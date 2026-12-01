@@ -1,0 +1,8 @@
+# H04 - Event: stage keynote speaker
+# Tests: speaker + crowd, big slide text, lanyards
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Event photograph at a tech conference. A man in his fifties with grey hair and glasses, in a navy overshirt with a headset microphone, stands mid-gesture on a dark stage,
+one hand open toward the audience. Behind him a huge LED screen shows a slide in white bold sans-serif on black: "SAME PROMPT. SAME SEED." and below
+in orange "Real timings on one RTX 3090". The backs of heads and raised phones of the audience fill the dark foreground; one attendee in focus wears a lanyard
+badge reading "LOCAL AI SUMMIT". Blue and orange stage lighting, slight haze, 70mm lens, f/2.8.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

@@ -1,0 +1,7 @@
+# H07 - Work: kitchen chef plating
+# Tests: hands with tweezers, embroidered name, order tickets
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Documentary photograph in a busy restaurant kitchen. A chef in her forties with tattooed forearms and hair tied under a bandana carefully plates a dish with tweezers,
+placing a nasturtium leaf on a seared scallop; her other hand steadies the plate, fingers sharp and natural. Her white jacket has embroidered blue script: "Chef Amara".
+Behind her a steel rail of paper order tickets, the front one reading "TABLE 7" and "2x SCALLOP". Copper pans, steam, warm pass lights, 50mm lens, f/2.8.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

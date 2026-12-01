@@ -1,0 +1,16 @@
+# P08 - Travel: travel coastal journey kit
+# Tests: many small printed items, glasses, rain
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Lifestyle product still life on a rainy seaside railway platform. An open vintage brown leather travel case sits
+on a wet rust-red bench; a vintage blue-and-cream train waits on the right, iron canopy columns and a grey sea
+behind, light rain.
+Inside the case, neatly arranged:
+- tortoiseshell sunglasses, the inner arm printed "SOLENNE ARCHIVE";
+- a cream ticket card reading "COASTAL JOURNEY", below it "PORT SOLENNE → BELLEMER", below it "DEPARTURE 08:40 · PLATFORM 2";
+- a vintage postcard of a seaside hotel captioned "BELLEMER, CÔTE D'AZUR";
+- a folded newspaper with the masthead "THE COASTAL GAZETTE" and the headline "MORNING EXPRESS LEAVES IN THE RAIN";
+- a small bundle of dried lavender tied with blue ribbon;
+- a brass key with a burgundy leather fob stamped "HOTEL BELLEMER" and "214".
+A brass luggage tag on the bench reads "S. ARCHIVE PARIS". Raindrops bead on the leather.
+50mm lens, f/4, soft overcast light, nostalgic travel catalogue look.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

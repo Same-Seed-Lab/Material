@@ -1,0 +1,10 @@
+# S04 - Architecture diagrams: diagram alpine tower
+# Tests: exploded floors, glass box, snow, tiny figures (people)
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Architectural visualization on a pure white background: an exploded axonometric of an alpine research and reading tower standing on a square of snow
+with dark rocks. A rough stone plinth with a glass-fronted library room at the base; a tall timber post-and-beam frame with steel cross bracing;
+two floating timber floors holding compact wooden study pods with bookshelves, connected by black steel stairs; a frameless glass observation box at the top
+with a snow-covered roof carrying weather instruments, anemometers and antennas. Thin vertical guide lines show how the levels separate.
+Five tiny people in winter clothing on the snow, one crouching beside an equipment case. Crisp soft shadows, photoreal materials.
+Thin black sans-serif text: "ALTITUDE 2,460 m" at the top left and "EXPLODED AXONOMETRIC 01" at the bottom right.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

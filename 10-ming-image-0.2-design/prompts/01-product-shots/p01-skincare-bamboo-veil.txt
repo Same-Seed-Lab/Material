@@ -1,0 +1,12 @@
+# P01 - Skincare: skincare bamboo veil
+# Tests: label text on curved ribbed glass, water droplets, mist
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Luxury skincare product photograph. A tall ribbed clear-glass pump bottle of cleansing gel with a white pump
+stands on a wet slab of dark slate. Minimal white rectangular label, thin wide-spaced sans-serif: "BAMBOO VEIL"
+on the first line and "150 mL" smaller below.
+Around it: a moss-covered river rock behind, a short section of green bamboo stalk lying on its side, a small
+white ceramic dish holding clear gel, a folded oatmeal linen cloth, a piece of pumice, and clear water beads
+scattered across the slate catching highlights. A bamboo branch with dew-covered leaves enters from the top left.
+Background: misty bamboo forest, morning sun rays cutting through the fog. 85mm lens, f/4, bottle tack sharp,
+background softly blurred, cool green-grey palette, premium spa catalogue look.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

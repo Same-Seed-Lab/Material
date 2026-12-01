@@ -1,0 +1,21 @@
+# W08 - Product & SaaS: attraction orbit observatory
+# Tests: dark UI, planet imagery, event table, pricing tiers
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Observatory visitor website, deep black-navy background, warm gold accents, white sans-serif type, dark rounded cards with thin gold borders.
+Header: ringed-planet logo and wordmark "ORBIT"; nav "Experiences", "Tonight's Sky", "Events", "Visit"; gold outline button "Tickets".
+Hero: a giant ringed gas planet glowing in a starry night sky above a hilltop observatory with a silver dome and a lit glass pavilion.
+Headline "ORBIT" bold with "Observatory" light beneath, subline "Look up. See everything.", gold button "Plan Your Visit →", small "SCROLL" cue.
+Gold kicker "OBSERVING HIGHLIGHTS ✦", heading "Tonight's Sky", three cards with round thumbnails:
+"Waxing Moon" "Bright all night" "Best: 9:45 PM"; "Jupiter" "Near opposition" "Best: 11:20 PM"; "Orion Nebula" "Low in the south" "Best: 10:15 PM".
+Gold kicker "STEP INSIDE ✦", heading "Immersive Experiences", three photo cards:
+"01 Orbit Dome Theater" "A 360° journey through the universe." (audience under a starry dome);
+"02 Solar System Walk" "Walk among giant planets and moons." (glowing planet spheres along a dark walkway);
+"03 Telescope Deck" "See the night sky through a real telescope." (large telescope on a terrace above mountains).
+Gold kicker "WHAT'S HAPPENING ✦", heading "Events", date pills "May 24" (active gold), "May 25", "May 26", "May 27"; two event rows:
+"Meteor Shower Viewing" "Observe the Eta Aquariids from the deck." "9:00 PM" "$18" button "Buy Ticket";
+"Astronomy Lecture: Black Holes" "A guided talk with live Q&A." "6:00 PM" "$12" button "Buy Ticket".
+Gold kicker "TICKETS", heading "Tickets", sub "One ticket. Endless wonder.", outline button "View All Tickets →"; three pricing cards:
+"Explorer" "$24 ADULT" (All exhibits, Dome Theater, Telescope Deck); "Nebula" "$34 ADULT" with a gold "MOST POPULAR" badge (All exhibits, Dome Theater, Telescope Deck, Guided tour);
+"Orbit Pass" "$54 ADULT" (Three visits, Dome Theater, Telescope Deck).
+Footer: "© 2026 ORBIT Observatory. All rights reserved." and links "About", "Accessibility", "Privacy", "Contact".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

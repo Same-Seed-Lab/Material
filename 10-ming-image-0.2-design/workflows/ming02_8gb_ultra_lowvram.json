@@ -1,0 +1,718 @@
+{
+  "last_node_id": 17,
+  "last_link_id": 18,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "MarkdownNote",
+      "pos": [
+        -560,
+        80
+      ],
+      "size": [
+        480,
+        440
+      ],
+      "title": "Ming-Image 0.2 \u2014 8 GB VRAM Ultra-Low-VRAM (9.0 GB Enc + 2.7 GB DiT)",
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "## Ming-Image 0.2 Design \u2014 8 GB VRAM Ultra-Low-VRAM\n\n- **Text Encoder:** `ming_image_0.2_ling_mini_2.0_w3a8_ultra_lowvram.safetensors` (`9.03 GB`, runs on CPU offload cleanly!)\n- **Diffusion Model:** `ming_image_0.2_design_w3a8.safetensors` (`2.72 GB` \u2014 or swap to `w4a8` `3.49 GB` for sharper fine text!)\n- **VAE:** `ming_image_vae_bf16.safetensors` (`0.25 GB`) with `VAEDecodeTiled(512)`\n- **Total Disk:** **`12.00 GB`** (4\u00d7 smaller than BF16, zero custom nodes required!).\n- **Tip:** Launch ComfyUI with `--lowvram` on 8 GB cards."
+      ],
+      "color": "#1b3a5c",
+      "bgcolor": "#132940"
+    },
+    {
+      "id": 2,
+      "type": "UNETLoader",
+      "pos": [
+        -40,
+        80
+      ],
+      "size": [
+        420,
+        90
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "widgets_values": [
+        "ming_image_0.2_design_w3a8.safetensors",
+        "default"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 3,
+      "type": "CLIPLoader",
+      "pos": [
+        -40,
+        210
+      ],
+      "size": [
+        420,
+        110
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            7
+          ]
+        }
+      ],
+      "widgets_values": [
+        "ming_image_0.2_ling_mini_2.0_w3a8_ultra_lowvram.safetensors",
+        "qwen_image",
+        "cpu"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 4,
+      "type": "VAELoader",
+      "pos": [
+        -40,
+        360
+      ],
+      "size": [
+        420,
+        65
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            17
+          ]
+        }
+      ],
+      "widgets_values": [
+        "ming_image_vae_bf16.safetensors"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 8,
+      "type": "PrimitiveInt",
+      "pos": [
+        -40,
+        470
+      ],
+      "size": [
+        200,
+        85
+      ],
+      "title": "Width",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            3,
+            5
+          ]
+        }
+      ],
+      "widgets_values": [
+        1024,
+        "fixed"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "PrimitiveInt",
+      "pos": [
+        180,
+        470
+      ],
+      "size": [
+        200,
+        85
+      ],
+      "title": "Height",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            4,
+            6
+          ]
+        }
+      ],
+      "widgets_values": [
+        1024,
+        "fixed"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "CLIPTextEncode",
+      "pos": [
+        430,
+        80
+      ],
+      "size": [
+        420,
+        280
+      ],
+      "title": "Prompt (Quotes = Exact Text; prepend RGBA for transparent)",
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            10
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Modern Swiss editorial graphic design festival poster on warm off-white matte paper stock, clean structured grid layout, palette of deep cobalt blue, vermilion red, charcoal black, and cream.\n\nTop bar: small crisp uppercase sans-serif metadata separated by thin black rules: \"TOKYO DESIGN WEEK 2026\" on the left, \"NOV 26 - DEC 04\" centered, \"ROPPONGI HILLS\" on the right.\n\nHero typography: massive bold geometric display title stacked cleanly across two lines: \"FORM &\" in deep cobalt blue, \"SIGNAL\" in vermilion red, with ultra-crisp kerning and sharp vector edges.\n\nCenter visual: stylized minimalist Bauhaus architectural sculpture made of intersecting matte ceramic arches, brushed aluminum spheres, and bold diagonal shadow planes rendered with subtle risograph halftone grain.\n\nBottom 3-column info grid separated by hairline rules:\nColumn 1 heading \"EXHIBITION\" with body \"42 Independent Studios / Spatial Typography & Print\".\nColumn 2 heading \"KEYNOTE\" with body \"Main Hall 18:00 JST / Open Admission\".\nColumn 3 rounded vermilion pill badge reading \"FREE ENTRY\" above a small crisp geometric QR-style emblem and \"DESIGNWEEK.JP\"."
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 6,
+      "type": "ModelAttentionBackend",
+      "pos": [
+        430,
+        400
+      ],
+      "size": [
+        280,
+        60
+      ],
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "widgets_values": [
+        "comfy kitchen attention"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "ModelSamplingFlux",
+      "pos": [
+        430,
+        500
+      ],
+      "size": [
+        280,
+        120
+      ],
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 3
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            8,
+            9
+          ]
+        }
+      ],
+      "widgets_values": [
+        1.15,
+        0.5,
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": 10,
+      "type": "EmptyLatentImage",
+      "pos": [
+        750,
+        500
+      ],
+      "size": [
+        220,
+        110
+      ],
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 5
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            15
+          ]
+        }
+      ],
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "type": "RandomNoise",
+      "pos": [
+        900,
+        80
+      ],
+      "size": [
+        240,
+        85
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "widgets_values": [
+        42,
+        "randomize"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "KSamplerSelect",
+      "pos": [
+        900,
+        200
+      ],
+      "size": [
+        240,
+        60
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            13
+          ]
+        }
+      ],
+      "widgets_values": [
+        "euler"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "BasicScheduler",
+      "pos": [
+        900,
+        300
+      ],
+      "size": [
+        240,
+        105
+      ],
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            14
+          ]
+        }
+      ],
+      "widgets_values": [
+        "simple",
+        12,
+        1.0
+      ]
+    },
+    {
+      "id": 14,
+      "type": "BasicGuider",
+      "pos": [
+        900,
+        440
+      ],
+      "size": [
+        240,
+        55
+      ],
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 9
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 10
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        1180,
+        80
+      ],
+      "size": [
+        260,
+        220
+      ],
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 11
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 12
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 13
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 14
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 15
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            16
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": null
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "VAEDecodeTiled",
+      "pos": [
+        1180,
+        340
+      ],
+      "size": [
+        260,
+        150
+      ],
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 16
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "widgets_values": [
+        512,
+        64,
+        64,
+        8
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 17,
+      "type": "SaveImage",
+      "pos": [
+        1490,
+        80
+      ],
+      "size": [
+        480,
+        500
+      ],
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 18
+        }
+      ],
+      "outputs": [],
+      "widgets_values": [
+        "Ming02_8GB_UltraLowVRAM"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      0,
+      6,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      6,
+      0,
+      7,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      8,
+      0,
+      7,
+      1,
+      "INT"
+    ],
+    [
+      4,
+      9,
+      0,
+      7,
+      2,
+      "INT"
+    ],
+    [
+      5,
+      8,
+      0,
+      10,
+      0,
+      "INT"
+    ],
+    [
+      6,
+      9,
+      0,
+      10,
+      1,
+      "INT"
+    ],
+    [
+      7,
+      3,
+      0,
+      5,
+      0,
+      "CLIP"
+    ],
+    [
+      8,
+      7,
+      0,
+      13,
+      0,
+      "MODEL"
+    ],
+    [
+      9,
+      7,
+      0,
+      14,
+      0,
+      "MODEL"
+    ],
+    [
+      10,
+      5,
+      0,
+      14,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      11,
+      11,
+      0,
+      15,
+      0,
+      "NOISE"
+    ],
+    [
+      12,
+      14,
+      0,
+      15,
+      1,
+      "GUIDER"
+    ],
+    [
+      13,
+      12,
+      0,
+      15,
+      2,
+      "SAMPLER"
+    ],
+    [
+      14,
+      13,
+      0,
+      15,
+      3,
+      "SIGMAS"
+    ],
+    [
+      15,
+      10,
+      0,
+      15,
+      4,
+      "LATENT"
+    ],
+    [
+      16,
+      15,
+      0,
+      16,
+      0,
+      "LATENT"
+    ],
+    [
+      17,
+      4,
+      0,
+      16,
+      1,
+      "VAE"
+    ],
+    [
+      18,
+      16,
+      0,
+      17,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.7,
+      "offset": [
+        620,
+        40
+      ]
+    }
+  },
+  "version": 0.4
+}

@@ -1,0 +1,189 @@
+{
+ "_note": "Run order. Seed, length and size are shared; mp = megapixels. refs = images in <Picture n> order.",
+ "seed": 240117,
+ "draft_mp": 0.4,
+ "hi_mp": 1.0,
+ "aspect": "16:9 (Widescreen)",
+ "jobs": [
+  {
+   "id": "l0_woman",
+   "kind": "t2v",
+   "mp": 0.4,
+   "prompt": "integrated_multimodal_description: [Shot 1] Realistic handheld footage in a busy coffee shop in the morning. A young woman sits at a small table working on a laptop, a cup of coffee beside it. She closes the laptop, stands up, walks to the counter, then turns and walks back to her seat.\n\noverall_soundscape: Quiet coffee-shop ambience, cups clinking, low chatter.\n\nnon_diegetic_music: None."
+  },
+  {
+   "id": "l0_latina",
+   "kind": "t2v",
+   "mp": 0.4,
+   "prompt": "integrated_multimodal_description: [Shot 1] Realistic handheld footage in a busy coffee shop in the morning. A young Latina woman sits at a small table working on a laptop, a cup of coffee beside it. She closes the laptop, stands up, walks to the counter, then turns and walks back to her seat.\n\noverall_soundscape: Quiet coffee-shop ambience, cups clinking, low chatter.\n\nnon_diegetic_music: None."
+  },
+  {
+   "id": "l0_police",
+   "kind": "t2v",
+   "mp": 0.4,
+   "prompt": "integrated_multimodal_description: [Shot 1] Realistic handheld footage in a busy coffee shop in the morning. A young Latina police officer sits at a small table working on a laptop, a cup of coffee beside it. She closes the laptop, stands up, walks to the counter, then turns and walks back to her seat.\n\noverall_soundscape: Quiet coffee-shop ambience, cups clinking, low chatter.\n\nnon_diegetic_music: None."
+  },
+  {
+   "id": "sb0_alley",
+   "kind": "t2v",
+   "mp": 1.0,
+   "prompt": "integrated_multimodal_description: [Shot 1] Realistic footage in a narrow city alley in daylight. A young Latina police officer walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape: Distant traffic, footsteps on wet concrete.\n\nnon_diegetic_music: None."
+  },
+  {
+   "id": "l1_cafe",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>. Reference role: identity anchor. Keep her face, hair and jewellery exactly.\n\nsummary:\n[reference generation] <Subject 1> works on a laptop in a coffee shop.\n\ndetailed_description:\n[Shot 1] Realistic handheld footage in a busy coffee shop in the morning. <Subject 1> sits at a small table working on a laptop, a cup of coffee beside it. She closes the laptop, stands up, walks to the counter, then turns and walks back to her seat.\n\noverall_soundscape:\nNatural ambience of the location.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l1_cafe_police",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>. Reference role: identity anchor. Keep her face, hair and jewellery exactly.\n\nsummary:\n[reference generation] <Subject 1>, a police officer, works on a laptop in a coffee shop.\n\ndetailed_description:\n[Shot 1] Realistic handheld footage in a busy coffee shop in the morning. <Subject 1>, a police officer, sits at a small table working on a laptop, a cup of coffee beside it. She closes the laptop, stands up, walks to the counter, then turns and walks back to her seat.\n\noverall_soundscape:\nNatural ambience of the location.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l1_coat",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>. Reference role: identity anchor. Keep her face, hair and jewellery exactly.\n\nsummary:\n[reference generation] <Subject 1> gets ready to leave a coffee shop.\n\ndetailed_description:\n[Shot 1] Realistic footage in a busy coffee shop in the morning. <Subject 1> sits at a small table working on a laptop. She closes the laptop, stands up, takes a long camel coat from the back of her chair and puts it on.\n\noverall_soundscape:\nNatural ambience of the location.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l1_piano",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>. Reference role: identity anchor. Keep her face, hair and jewellery exactly.\n\nsummary:\n[reference generation] <Subject 1> plays piano in a smoky bar.\n\ndetailed_description:\n[Shot 1] Realistic footage in a dark, smoky bar at night, warm lamp light. <Subject 1> sits at an upright piano and plays, swaying gently with the music, cigar smoke drifting through the light.\n\noverall_soundscape:\nPiano, glasses clinking, low bar chatter.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "sb1_alley",
+   "kind": "r2v",
+   "mp": 1.0,
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>. Reference role: identity anchor. Keep her face, hair and jewellery exactly.\n\nsummary:\n[reference generation] <Subject 1>, a police officer, searches an alley.\n\ndetailed_description:\n[Shot 1] Realistic footage in a narrow city alley in daylight. <Subject 1>, a police officer, walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape:\nDistant traffic, footsteps on concrete.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "sheet_casual",
+   "kind": "sheet",
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "a plain white fitted t-shirt, beige straight-leg trousers and white sneakers"
+  },
+  {
+   "id": "sheet_police",
+   "kind": "sheet",
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "a navy police uniform shirt with a plain silver badge with no text and round shoulder patches, black duty trousers with a black belt, black boots"
+  },
+  {
+   "id": "sheet_summer",
+   "kind": "sheet",
+   "refs": [
+    "inputs/her_doorway.png"
+   ],
+   "prompt": "a yellow linen sundress, a straw sun hat and tan sandals"
+  },
+  {
+   "id": "l2_coat",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "inputs/her_doorway.png",
+    "results/sheets/sheet_casual.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman shown in <Picture 1>. <Picture 2> is a character sheet of the same woman from several angles. Keep her face, hair, jewellery and the outfit from the sheet exactly.\n\nsummary:\n[reference generation] <Subject 1> gets ready to leave a coffee shop.\n\ndetailed_description:\n[Shot 1] Realistic footage in a busy coffee shop in the morning. <Subject 1> sits at a small table working on a laptop. She closes the laptop, stands up, takes a long camel coat from the back of her chair and puts it on.\n\noverall_soundscape:\nNatural ambience of the location.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l2_alley_lo",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "inputs/her_doorway.png",
+    "results/sheets/sheet_police.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>. <Picture 2> is a character sheet of her in uniform. Keep her face, hair, earrings and the uniform from the sheet exactly.\n\nsummary:\n[reference generation] <Subject 1>, a police officer, searches an alley.\n\ndetailed_description:\n[Shot 1] Realistic footage in a narrow city alley in daylight. <Subject 1> walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape:\nDistant traffic, footsteps on concrete.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "sb2_alley",
+   "kind": "r2v",
+   "mp": 1.0,
+   "refs": [
+    "inputs/her_doorway.png",
+    "results/sheets/sheet_police.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>. <Picture 2> is a character sheet of her in uniform. Keep her face, hair, earrings and the uniform from the sheet exactly.\n\nsummary:\n[reference generation] <Subject 1>, a police officer, searches an alley.\n\ndetailed_description:\n[Shot 1] Realistic footage in a narrow city alley in daylight. <Subject 1> walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape:\nDistant traffic, footsteps on concrete.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l2_summer",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "inputs/her_doorway.png",
+    "results/sheets/sheet_summer.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman seen in <Picture 1>, wearing the outfit in <Picture 2>. Take only her identity from <Picture 1> and only the clothes from <Picture 2>.\n\nsummary:\n[reference generation] <Subject 1> walks down an alley.\n\ndetailed_description:\n[Shot 1] Realistic footage in a narrow city alley in daylight. <Subject 1> walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape:\nDistant traffic, footsteps on concrete.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "refmod_build",
+   "kind": "refmod_build",
+   "name": "ssl_her_police",
+   "refmod_type": "identity",
+   "refs": [
+    "inputs/her_doorway.png",
+    "results/sheets/sheet_police.png"
+   ]
+  },
+  {
+   "id": "sb3_alley",
+   "kind": "refmod_r2v",
+   "mp": 1.0,
+   "refmods": [
+    "ssl_her_police"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is defined by the loaded identity RefMod.\n\nsummary:\n[reference generation] <Subject 1> walks cautiously down an alley.\n\ndetailed_description:\n[Shot 1] Realistic footage in a narrow city alley in daylight. <Subject 1> walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape:\nDistant traffic, footsteps on concrete.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l3_alley_lo",
+   "kind": "refmod_r2v",
+   "mp": 0.4,
+   "refmods": [
+    "ssl_her_police"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is defined by the loaded identity RefMod.\n\nsummary:\n[reference generation] <Subject 1> walks cautiously down an alley.\n\ndetailed_description:\n[Shot 1] Realistic footage in a narrow city alley in daylight. <Subject 1> walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape:\nDistant traffic, footsteps on concrete.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l2_coat_sheetonly",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "results/sheets/sheet_casual.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman shown in the character sheet <Picture 1>. Keep her face, hair, jewellery and the outfit from the sheet exactly: white t-shirt, beige trousers, white sneakers.\n\nsummary:\n[reference generation] <Subject 1> gets ready to leave a coffee shop.\n\ndetailed_description:\n[Shot 1] Realistic footage in a busy coffee shop in the morning. <Subject 1> sits at a small table working on a laptop. She closes the laptop, stands up, takes a long camel coat from the back of her chair and puts it on.\n\noverall_soundscape:\nNatural ambience of the location.\n\nnon_diegetic_music:\nNone."
+  },
+  {
+   "id": "l2_summer_sheets",
+   "kind": "r2v",
+   "mp": 0.4,
+   "refs": [
+    "results/sheets/sheet_casual.png",
+    "results/sheets/sheet_summer.png"
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the woman seen in <Picture 1>, wearing the outfit in <Picture 2>. Take only her identity from <Picture 1> and only the clothes from <Picture 2>.\n\nsummary:\n[reference generation] <Subject 1> walks down an alley.\n\ndetailed_description:\n[Shot 1] Realistic footage in a narrow city alley in daylight. <Subject 1> walks cautiously down the alley, looking left and right as if searching for clues, slowing to glance behind a stack of crates.\n\noverall_soundscape:\nDistant traffic, footsteps on concrete.\n\nnon_diegetic_music:\nNone."
+  }
+ ]
+}

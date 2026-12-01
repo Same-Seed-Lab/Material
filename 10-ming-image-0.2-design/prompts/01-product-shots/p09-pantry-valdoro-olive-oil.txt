@@ -1,0 +1,11 @@
+# P09 - Pantry: pantry valdoro olive oil
+# Tests: tall bottle label hierarchy, oil pools, golden light
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Gourmet product photograph. A tall dark-green glass bottle of olive oil on a rough travertine counter in a rustic
+Mediterranean kitchen. Cream label, elegant serif, five lines: "VALDORO", "ESTATE" small, "No. 17" large,
+then at the bottom "EXTRA VIRGIN OLIVE OIL" and "SINGLE ESTATE" in small caps.
+Props: a ceramic bowl of green and black olives with a sprig of leaves, a vintage silver spoon, a few golden pools
+of oil on the stone, a folded linen napkin, a handwritten recipe card. An olive branch with fruit enters from the
+left. Behind: sage-green plaster wall with stone shelves holding clay jugs and bowls, an open window with green
+shutters looking out on olive hills at sunset. Warm low sun, 50mm lens, f/4.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

@@ -1,0 +1,23 @@
+# W05 - Commerce: beauty veloura serum
+# Tests: PDP, stats, ingredient callouts, 2 reviewer faces (people)
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Premium skincare product page, warm ivory background, deep green serif headings, sage accents, generous whitespace.
+Header: thin serif wordmark "VELOURA"; nav "SHOP", "RITUAL", "OUR STORY", "JOURNAL"; right "SEARCH", "ACCOUNT", "BAG (0)".
+Left: three stacked product photos: a dark green glass dropper bottle labelled "VELOURA", "NIGHT REPAIR SERUM", "30 mL / 1.0 FL. OZ." on a stone plinth in raking sunlight;
+a dropper releasing a single amber drop into a rippled ceramic dish; the bottle beside an olive sprig, smooth stones and a folded towel.
+Right: breadcrumb "SHOP / SERUMS"; serif title "VELOURA — Night Repair Serum";
+description "A restorative overnight concentrate for visibly smoother, calmer, more luminous skin by morning.";
+five stars "4.9 · 128 REVIEWS"; price "$98.00" with "30 mL / 1.0 FL. OZ."; size pill "30 mL"; quantity stepper "— 1 +";
+accordion rows "KEY INGREDIENTS" (sage highlight), "HOW TO USE", "FULL INGREDIENT LIST", "DELIVERY & RETURNS";
+button "ADD TO CART — $98.00"; note "Complimentary shipping on orders over $75".
+Section kicker "THE FORMULA", serif heading "Night renewal, precisely measured."
+Sage panel: a glossy amber droplet on a stone disc with four callouts: "0.1% ENCAPSULATED RETINAL — Supports overnight renewal",
+"2% ECTOIN — Helps reinforce the moisture barrier", "FERMENTED PEPTIDE COMPLEX — Improves the look of firmness", "BISABOLOL — Comforts visible redness".
+Stats panel: "CLINICALLY OBSERVED", "After 28 nights of consistent use.*", three big serif figures "92%" "said skin felt smoother", "88%" "saw improved luminosity",
+"84%" "noticed firmer-looking skin", footnote "*Consumer perception study of 52 participants, ages 28–58."
+Section kicker "COMMUNITY NOTES", heading "What they noticed", right "4.9 OUT OF 5 ★★★★★  READ ALL 128 REVIEWS →".
+Two review cards with round portrait photos:
+a woman in her thirties with wavy brown hair and a warm smile — "By the third week, my skin looked rested even when I wasn't. The texture feels silky, never heavy, and my morning redness is noticeably calmer." — "ELENA M." "Verified buyer · Combination skin";
+a woman in her forties with hair tied back and fine smile lines — "One drop is enough for my entire face. I wake up with softer skin, and the fine lines around my eyes look less pronounced, without any irritation." — "SOPHIE R." "Verified buyer · Sensitive skin".
+Footer strip: "FORMULATED WITH INTENTION · DERMATOLOGIST TESTED · CRUELTY FREE".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

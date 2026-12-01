@@ -1,0 +1,21 @@
+# W03 - Music & events: festival afterglow 2027
+# Tests: 6 artist faces + names, schedule table, ticket tiers (people)
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Bold music festival landing page, near-black purple background, hot pink, orange and cyan neon accents, condensed sans-serif type.
+Top label "AFTERGLOW ✳ MUSIC FESTIVAL". Massive stacked 3D headline "AFTER" in cream and "GLOW" in an orange-to-pink gradient,
+with "2027" in cyan brush script overlapping. Subline "SUNSET FIELDS | JUNE 18–19, 2027".
+Hero photo on the right: a main stage at sunset, steel truss, pink and cyan lasers, a crowd with raised hands in silhouette,
+and an orange pill button "SECURE YOUR SPOT →".
+Section "/ LINEUP" with a halftone sun icon, six portrait cards with neon outlines, each a different person lit in pink, cyan or orange:
+"NOVASTAR" "LIVE" tag "SAT" (young man with glasses and stubble); "MIRAGE CLUB" "DANCE SET" tag "FRI" (woman with long wavy hair and hoop earrings);
+"JUNO PULSE" "HEADLINER" tag "SAT" (masked performer in a hood); "LUNA VERDANT" "LIVE" tag "FRI" (bearded man with curly hair);
+"NEON DIOXIDE" "B2B" tag "FRI" (young man with curly hair); "VELVET ORBIT" "CLOSING SET" tag "SAT" (woman with long braids).
+Section "TWO-DAY SCHEDULE /" with two tab pills "FRI · JUNE 18" (active, coral) and "SAT · JUNE 19". Two schedule tables side by side:
+Friday: "4:00 PM  SUNSET STAGE  LUNA VERDANT", "6:30 PM  ECHO STAGE  NEON DIOXIDE", "9:00 PM  SUNSET STAGE  MIRAGE CLUB".
+Saturday: "4:00 PM  ECHO STAGE  NOVASTAR", "6:30 PM  SUNSET STAGE  JUNO PULSE", "9:30 PM  SUNSET STAGE  VELVET ORBIT".
+Section "+ TICKETS" with two ticket-stub cards: cyan tag "BEST VALUE", "GA", "$149", perks "2-DAY ENTRY", "ALL STAGES", "RE-ENTRY", "FESTIVAL MAP", button "BUY GA";
+coral-to-purple card with tag "MOST POPULAR", "GA+", "$249", perks "2-DAY ENTRY", "ALL STAGES", "FAST-LANE ACCESS", "VIP LOUNGE ACCESS", button "BUY GA+".
+"FAQ ✳" with two rows: "What should I bring?" — "Comfortable clothes, water, sunscreen and an open mind. No glass, outside alcohol or drones."
+and "Can I re-enter the festival?" — "Yes. Wristbands allow re-entry on both days."
+Footer: "AFTERGLOW 2027", "© 2026 Afterglow Music Festival. All rights reserved.", nav "HOME", "LINEUP", "SCHEDULE", "TICKETS", "FAQ", three round social icons.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

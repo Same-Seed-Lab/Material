@@ -1,0 +1,11 @@
+# S01 - Interiors: interior bay c studio
+# Tests: deep perspective, 2 people working (people)
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Architectural interior photograph of an architecture studio in a converted brick warehouse. Tall black steel-framed windows along the left wall,
+exposed steel roof trusses, track spotlights, polished concrete floor with soft reflections.
+A black hanging sign with white letters reads "BAY C". At the back, a steel mezzanine library full of books with a black steel stair,
+and a frosted glass meeting box with a moss-green felt panel.
+Two architects at work: a man in his thirties in a dark jacket leaning over a long oak table reviewing drawings,
+and a woman in her thirties in a camel coat reading a document beside rolling carts of material samples; natural poses, realistic faces and hands.
+Foreground: oak desk with a floor plan, a green clothbound notebook, a steel ruler and a pen. Soft overcast daylight, 24mm lens, eye level, f/8.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

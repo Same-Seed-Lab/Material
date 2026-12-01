@@ -1,0 +1,11 @@
+# P02 - Skincare: skincare moss dew
+# Tests: small label text, aloe gel translucency, reflections
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Luxury skincare product photograph. A small clear-glass serum dropper bottle with a white rubber bulb stands on a
+cushion of bright green moss on a wet dark stone slab at the edge of a forest stream. White label, thin
+wide-spaced sans-serif: "MOSS DEW" on the first line and "30 mL" smaller below.
+Props: large aloe vera leaves beaded with water behind the bottle, a sliced aloe leaf showing its translucent gel
+in the foreground, a smooth grey river stone on a folded linen cloth, a fern frond in the lower right.
+Background: shallow stream with soft mist rising off the water, tall dark tree trunks, cool dawn light.
+85mm lens, f/4, crisp droplets, calm green and slate palette.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

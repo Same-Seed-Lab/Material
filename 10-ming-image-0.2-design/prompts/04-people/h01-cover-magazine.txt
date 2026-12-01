@@ -1,0 +1,11 @@
+# H01 - Design + person: cover magazine
+# Tests: face at cover scale, cover lines around a head, masthead overlap
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Print magazine cover, portrait layout centered in a square frame on a plain light grey wall, photographed straight on.
+Cover photo: a woman in her early thirties with short natural curly hair, warm brown skin with visible pores and a few freckles,
+wearing a rust-coloured knit sweater, chin resting on one hand, looking straight into the lens with a slight smile. Soft window light, cream backdrop.
+Masthead across the top in a huge black high-contrast serif: "LOCAL", partly tucked behind her hair.
+Top left small: "ISSUE 12 / WINTER 2026". Cover lines on the left in black sans-serif: "THE QUIET MAKERS" large, below it
+"Six studios building without the cloud"; lower "HOME LAB" large, below it "One GPU, endless ideas". Bottom right a rust circle sticker "NEW SERIES".
+Bottom left: a small barcode with "€9.50".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

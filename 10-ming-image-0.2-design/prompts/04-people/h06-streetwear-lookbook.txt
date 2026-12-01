@@ -1,0 +1,8 @@
+# H06 - Fashion: streetwear lookbook
+# Tests: two full bodies, garment print text, shoes
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Streetwear lookbook photograph, full body, on a sunlit concrete skate plaza. Two models stand side by side:
+a woman in her twenties in an oversized washed-black hoodie with a white back-print visible as she looks over her shoulder reading "SAME SEED" in a heavy arched font,
+cargo pants and chunky white sneakers; a man in his twenties in a cream work jacket, a black T-shirt with a small chest print "EP. 10", wide trousers and black boots,
+hands in his pockets. Hard afternoon sun, long shadows, clear blue sky, 35mm lens, f/8, full figures head to toe in frame.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

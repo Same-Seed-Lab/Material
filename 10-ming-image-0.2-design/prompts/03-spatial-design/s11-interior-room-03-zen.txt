@@ -1,0 +1,8 @@
+# S11 - Interiors: interior room 03 zen
+# Tests: minimal concrete, raked gravel, skylight
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Minimalist wabi-sabi interior photograph. A quiet room of grey lime-plastered walls with a floor of raked pale gravel in concentric circles around three
+flat stepping stones. A concrete hearth bench along the back wall with a smoke-darkened opening, a long weathered oak bench in front, three handmade ceramic jars and bowls.
+A rectangular skylight pours soft daylight down the wall. A wide doorway on the right frames a sculptural pine tree in a white courtyard behind a hanging linen cloth.
+A small bronze plaque on the hearth reads "ROOM 03". Calm, monochrome, 24mm lens, f/8, fine texture.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

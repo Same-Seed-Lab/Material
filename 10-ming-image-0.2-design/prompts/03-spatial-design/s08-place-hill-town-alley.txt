@@ -1,0 +1,8 @@
+# S08 - Buildings & places: place hill town alley
+# Tests: dense town, stepped alley, golden hour
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Elevated view of an ancient southern Italian hill town at golden hour. Honey-coloured limestone houses with terracotta tile roofs, small balconies with
+potted geraniums and laundry drying, green shutters. A narrow stone stairway alley drops steeply through the middle of the frame toward the valley.
+A stone bell tower rises on the right. Behind, more houses climb the hill, olive groves and dry hills fade into soft haze under a clear sky.
+Warm low sunlight raking across the facades, long shadows. 35mm lens, f/8, travel magazine photography.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

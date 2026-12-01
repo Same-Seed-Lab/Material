@@ -1,0 +1,8 @@
+# S09 - Hospitality: hospitality jungle retreat
+# Tests: thatch texture, water lilies, layered greenery
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Luxury eco-resort photograph at sunrise. Thatched-roof timber pavilions on stilts over a still lily pond, linked by wide wooden boardwalks and a broad stair;
+cream lounge sofas on the open decks, hanging ferns and trailing vines on every railing, warm lanterns glowing inside.
+Coconut palms and banana leaves all around, golden light and haze filtering through the canopy. The pond is covered with lily pads and white water lilies,
+mirroring the pavilions. 24mm lens, f/8, lush green and gold palette.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

@@ -1,0 +1,8 @@
+# H02 - Design + person: ad skincare closeup
+# Tests: face close-up, hand + fingers holding a labelled bottle
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Beauty advertisement photograph, tight close-up. A woman in her late twenties with dewy, unretouched skin (visible pores, fine peach fuzz, a small mole on the cheek),
+dark hair pulled back, holds a dark-green glass dropper bottle up next to her cheekbone between thumb and two fingers, nails short and natural.
+Bottle label, white serif: "VELOURA" and below "NIGHT REPAIR SERUM". Soft warm side light, sage-green seamless backdrop.
+Ad copy on the left in deep-green serif: "Wake up to your skin." and smaller sans-serif below: "Night Repair Serum · 30 mL".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

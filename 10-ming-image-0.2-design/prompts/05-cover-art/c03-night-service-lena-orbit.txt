@@ -1,0 +1,10 @@
+# C03 - Cover art: Night Service by Lena Orbit (illustrated retro, one figure)
+# Tests: illustration style, neon type, tracklist-sized small text
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Square single cover art in a retro 1980s Japanese city-pop illustration style: flat airbrushed colours, soft gradients.
+A night tram glides past a rain-wet platform under a violet and teal sky; a woman with a platinum crop and a silver jacket
+waits on the platform holding a cassette player, headphones around her neck, seen from the side. Pink neon reflections on the wet ground.
+Title in glowing pink neon script across the top: "Night Service". Artist name in chrome italic block letters below it: "LENA ORBIT".
+Along the bottom left edge, small white type: "1. NIGHT SERVICE  2. LAST CAR  3. ORBIT LINE".
+Bottom right corner: a small white rectangular retail barcode sticker, like on a CD, with crisp black vertical EAN-13 bars and the digits "5 012345 678924" printed underneath, and above it tiny text "LO-039 CD".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

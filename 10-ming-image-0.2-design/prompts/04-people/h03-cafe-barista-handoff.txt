@@ -1,0 +1,8 @@
+# H03 - Everyday + text: cafe barista handoff
+# Tests: two people's hands passing a cup, menu board text
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Candid lifestyle photograph inside a small specialty coffee bar. A barista in his twenties with a short beard and a denim apron hands a takeaway cup across the counter
+to a customer in her forties in a camel coat; both hands are visible on the cup, natural fingers. The cup sleeve reads "NORTHSIDE ROASTERS".
+Behind the counter: an espresso machine, shelves of coffee bags, and a black chalkboard menu in white chalk lettering:
+"ESPRESSO 2.80", "FLAT WHITE 3.60", "OAT LATTE 4.10", "FILTER OF THE DAY 3.20". Warm morning light through the front window, 35mm lens, f/2.8.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

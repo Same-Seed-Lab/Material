@@ -1,0 +1,9 @@
+# S07 - Buildings & places: place nordic fishing harbor
+# Tests: many small buildings, reflections, birds
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Landscape photograph of a Nordic fishing harbour on an overcast day. A row of red, mustard-yellow, teal and white wooden boat sheds with tin roofs
+stands on stilts above calm water; wooden cod-drying racks line the hillside behind them. Weathered wooden piers piled with lobster pots, coiled ropes,
+green nets and orange-and-white floats. A small white fishing boat and two wooden rowing boats moored in the foreground water, their reflections rippling.
+Gulls wheel in the grey sky. Front edge: an old wooden quay with iron bollards wrapped in rope and a heap of nets and floats.
+35mm lens, f/8, cool muted colours, rich detail.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

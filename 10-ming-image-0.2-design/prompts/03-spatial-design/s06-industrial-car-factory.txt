@@ -1,0 +1,9 @@
+# S06 - Buildings & places: industrial car factory
+# Tests: robots, sparks, 3 workers (people)
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Wide high-angle photograph inside a modern car assembly plant. Two parallel production lines run diagonally: an upper line carrying bare car bodies
+in blue, copper and silver; a lower welding cell where orange industrial robot arms weld a yellow body and a white body, bright sparks flying,
+a green body further along. Amber safety screens line the cell. In the foreground three workers in safety helmets and work clothes
+operate touchscreen control consoles, one in a hi-vis vest. White steel roof, long LED strips, overhead cable trays, glossy epoxy floor with reflections.
+24mm lens, f/8, bright clean industrial lighting, realistic hands and faces.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

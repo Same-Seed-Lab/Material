@@ -1,0 +1,10 @@
+# C02 - Cover art: Low Sun Ritual by Juno Index (photographic, one person)
+# Tests: face + hands in golden light, title over photo, parental-advisory-style box
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Square single cover art. Cinematic film photograph: a man in his thirties with long dark curly hair and a short beard stands
+waist-deep in a calm lake at sunset, eyes closed, face tilted up into the low orange sun, both hands cupping water in front of his chest,
+droplets falling between his fingers. Warm haze, lens flare, dark pine silhouettes on the far shore, 35mm film grain.
+Title in elegant thin cream serif, centered in the upper sky: "Low Sun Ritual". Below it, smaller wide-spaced sans-serif: "JUNO INDEX".
+A small white rectangle in the bottom left corner with black text: "LIVE AT LAKE ORRA".
+Bottom right corner: a small white rectangular retail barcode sticker, like on a CD, with crisp black vertical EAN-13 bars and the digits "5 012345 678917" printed underneath, and above it tiny text "JI-007 CD".
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

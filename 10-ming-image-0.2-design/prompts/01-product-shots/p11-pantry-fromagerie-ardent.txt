@@ -1,0 +1,9 @@
+# P11 - Pantry: pantry fromagerie ardent
+# Tests: cheese rind texture, wine glass, handwritten-style tag
+# Params: 2048x2048, 12 steps, CFG 1.0, euler/simple, seed 1337
+Gourmet product photograph. A thick wedge of aged washed-rind cheese with a creamy ivory paste and a dusty
+striped rind on a light beech board, set on rumpled natural linen. A small white paper tag tucked into the top of
+the rind, classic serif: "Fromagerie Ardent". A tulip glass of pale white wine stands just behind.
+Plain warm-grey studio backdrop, soft side light from a large window, gentle shadows. 85mm lens, f/4,
+understated French deli catalogue look.
+Render all text exactly as written, letter for letter. Do not add, repeat, or invent any other words, logos, or watermarks.

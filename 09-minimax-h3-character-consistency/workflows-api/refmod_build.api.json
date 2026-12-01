@@ -1,0 +1,63 @@
+{
+ "1": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+  }
+ },
+ "2": {
+  "class_type": "H3RefModCreateFromInputs",
+  "_meta": {
+   "title": "Create H3 RefMod"
+  },
+  "inputs": {
+   "name": "ssl_her_police",
+   "mode": "Full Reference",
+   "concept_type": "identity",
+   "extraction_preset": "identity_encode",
+   "background_retention": 0.0,
+   "ref_resolution": 1024,
+   "pool_h": 16,
+   "pool_w": 16,
+   "latent_frames": 16,
+   "identity": 0,
+   "merge": false,
+   "motion_only": false,
+   "multiplier": 1,
+   "max_tokens": 5120,
+   "audio_max_seconds": 30.0,
+   "audio_max_tokens": 5120,
+   "audio_budget_policy": "error",
+   "audio_concept_type": "voice",
+   "max_total_tokens": 0,
+   "description": "",
+   "save": true,
+   "budget_policy": "truncate",
+   "subfolder": "",
+   "vae": [
+    "1",
+    0
+   ],
+   "refs_image.ref_image_0": [
+    "900",
+    0
+   ],
+   "refs_image.ref_image_1": [
+    "901",
+    0
+   ]
+  }
+ },
+ "900": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "ssl9/her_doorway.png"
+  }
+ },
+ "901": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "ssl9/sheet_police.png"
+  }
+ }
+}
